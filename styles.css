@@ -1,0 +1,115 @@
+body{
+    justify-items: center;
+    background-color: whitesmoke;
+}
+main{
+    width:95%;
+    border-radius: .5rem;
+    border-style:double;
+    background-color: white;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1{
+    text-align: center;
+}
+#image{
+ justify-content: center;
+ display: flex;
+}
+#contact{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 1rem;
+    padding-right: 3rem;
+}
+#rightcontact{
+    width: 250px;
+    text-align: end;
+    
+}
+#leftcontact{
+    width: 250px;
+}
+#summary{
+    padding-left: 1rem;
+    margin-top: -20px;
+}
+h2{
+    margin-bottom: -15px;
+    font-size: 25px;
+
+}
+#education{
+    padding: 1rem;
+}
+h3{
+    margin-bottom: -15px;
+    font-size: 25px;
+}
+#education{
+    margin-top: -25px;
+}
+#edu-year{
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    justify-items: end;
+}
+
+#edu-info{
+    margin-top: -15px;
+}
+#edu-list{
+    justify-content: space-between;
+    display: flex;
+    margin-left: -30px;
+}
+h4{
+    margin-bottom: -15px;
+    font-size: 25px;
+}
+#skills-list{
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+}
+
+
+
+
+h5{
+    margin-bottom: -15px;
+    font-size: 25px;
+}
+#experience{
+    margin-top: -15px;
+}
+#experience-year{
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    justify-items: end;
+}
+
+#experience-info{
+    margin-top: -15px;
+}
+#experience-list{
+    display: flex;
+    flex-direction: column;
+}
+#experience-year2{
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    justify-items: end;
+}
+
+#experience-info2{
+    margin-top: -15px;
+}
+#experience-list2{
+    display: flex;
+    flex-direction: column;
+}
