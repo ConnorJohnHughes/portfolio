@@ -1,115 +1,173 @@
+:root{
+  --primary-color: #97acc5;
+  --hover-color: #00b894;
+  --background-color: #f9f9f9;
+  --accent-color: #2d3436;
+}
+
 body{
     justify-items: center;
-    background-color: whitesmoke;
+    background-color:var(--primary-color);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    background: linear-gradient(135deg, var(--primary-color), var(--background-color))
 }
+
 main{
-    width:95%;
     border-radius: .5rem;
     border-style:double;
-    background-color: white;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color:var(--background-color);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    max-width: 90%;
+    width: 75%;
 }
+.profile-pic img{
+    border-radius: 1rem;
+
+}
+
 h1{
     text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
 }
-#image{
- justify-content: center;
- display: flex;
+h1 {
+  position: relative;
+  font-size: 3rem;
+  margin-bottom: 1rem;
 }
-#contact{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding-left: 1rem;
-    padding-right: 3rem;
-}
-#rightcontact{
-    width: 250px;
-    text-align: end;
-    
-}
-#leftcontact{
-    width: 250px;
-}
-#summary{
-    padding-left: 1rem;
-    margin-top: -20px;
-}
-h2{
-    margin-bottom: -15px;
-    font-size: 25px;
 
+h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 0.5rem auto;
+  background: var(--hover-color);
+  border-radius: 2px;
 }
-#education{
-    padding: 1rem;
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
 }
+
+a:hover {
+  color: var(--hover-color);
+  text-decoration: underline wavy;
+}
+
+.profile-pic{
+    display: flex;
+    justify-content: center;
+}
+img{
+
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid gray;
+  box-shadow:  10px 10px rgba(0, 0, 0, 0.2);
+}
+
+h2, h3, h4, h5 {
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+  color: var(--accent-color);
+  border-left: 4px solid var(--hover-color);
+  padding-left: 8px;
+}
+
+.contact-info{
+    display: flex;
+    justify-content: space-around;
+}
+ .summary{
+    align-self: center;
+ }
 h3{
-    margin-bottom: -15px;
-    font-size: 25px;
+    margin-left: 8rem;
 }
-#education{
-    margin-top: -25px;
-}
-#edu-year{
-    justify-content: space-between;
+.schools{
     display: flex;
     flex-direction: row;
-    justify-items: end;
+    margin-left: 2rem;
+    justify-content: space-evenly;
+}
+#grc, #bates{
+    font-weight: 800;
+    font-size: 15px;
+}
+#bates-info, #grc-info{
+    padding-top: 3rem;
+    padding-right: 10rem;
+    line-height: 1rem;
 }
 
-#edu-info{
-    margin-top: -15px;
-}
-#edu-list{
-    justify-content: space-between;
+#edu-lists{
     display: flex;
-    margin-left: -30px;
+    flex-direction: row;
+    justify-content: space-around;
+    line-height: 2rem;
+    list-style-type: disc;
 }
 h4{
-    margin-bottom: -15px;
-    font-size: 25px;
+    margin-left: 8rem;
+}
+.left-list{
+    list-style-type:square;
+}
+.right-list{
+    list-style-type:square;
+}
+.skills{
+    display: flex;
+    flex-direction: column;
 }
 #skills-list{
-    justify-content: space-between;
     display: flex;
     flex-direction: row;
+    justify-content: space-around;
+}
+.summary, .education, .skills, #experience {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+ul li {
+  list-style: none;
+  position: relative;
+  padding-left: 20px;
 }
 
-
-
-
-h5{
-    margin-bottom: -15px;
-    font-size: 25px;
+ul li::before {
+  content: "✔";
+  color: var(--hover-color);
+  position: absolute;
+  left: 0;
 }
-#experience{
-    margin-top: -15px;
-}
-#experience-year{
-    justify-content: space-between;
-    display: flex;
-    flex-direction: row;
-    justify-items: end;
-}
-
-#experience-info{
-    margin-top: -15px;
-}
-#experience-list{
-    display: flex;
+@media (max-width: 768px) {
+  .contact-info {
     flex-direction: column;
-}
-#experience-year2{
-    justify-content: space-between;
-    display: flex;
-    flex-direction: row;
-    justify-items: end;
-}
+    align-items: center;
+    gap: 0.5rem;
+  }
 
-#experience-info2{
-    margin-top: -15px;
-}
-#experience-list2{
-    display: flex;
+  .schools {
     flex-direction: column;
+    align-items: center;
+  }
+
+  #skills-list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  main {
+    width: 95%;
+  }
 }
